@@ -1,0 +1,1 @@
+{"name":"rekap-garapan-dashboard","version":"1.0.0","private":true,"scripts":{"dev":"npx vercel dev"},"dependencies":{"google-auth-library":"^9.15.1"}}
